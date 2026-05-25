@@ -1,0 +1,54 @@
+# dependencies (bun install)
+node_modules
+
+# output
+out
+dist
+dist-ssr
+*.tgz
+
+# code coverage
+coverage
+*.lcov
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
+
+# IntelliJ based IDEs
+.idea
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# Windows / Visual Studio junk
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# local env overrides
+*.local
+
+# Finder (MacOS) folder config
+.DS_Store
